@@ -1,0 +1,97 @@
+/* ============================================================
+   animations.css — keyframes + scroll-reveal states
+   ============================================================ */
+
+/* ---------- Keyframes ---------- */
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes spin-slow {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+@keyframes ripple {
+  to { transform: scale(4); opacity: 0; }
+}
+
+@keyframes pulse-ring {
+  0%, 100% {
+    box-shadow: 0 0 34px rgba(59, 130, 246, 0.35), 0 22px 50px rgba(0, 0, 0, 0.6);
+  }
+  50% {
+    box-shadow: 0 0 64px rgba(59, 130, 246, 0.65), 0 22px 50px rgba(0, 0, 0, 0.6);
+  }
+}
+
+@keyframes pulse-soft {
+  0%, 100% { opacity: 0.8; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.06); }
+}
+
+@keyframes float-y {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+@keyframes scroll-wheel {
+  0% { opacity: 1; transform: translateY(0); }
+  70% { opacity: 0; transform: translateY(12px); }
+  100% { opacity: 0; transform: translateY(0); }
+}
+
+@keyframes glow-breathe {
+  0%, 100% { box-shadow: 0 0 16px rgba(59, 130, 246, 0.2); }
+  50% { box-shadow: 0 0 30px rgba(59, 130, 246, 0.45); }
+}
+
+/* ---------- Scroll reveal base states ----------
+   Elements get [data-anim] in HTML; JS adds .in-view */
+[data-anim] {
+  opacity: 0;
+  transition:
+    opacity 0.8s var(--ease),
+    transform 0.8s var(--ease);
+  transition-delay: var(--d, 0s);
+  will-change: opacity, transform;
+}
+
+[data-anim="fade-up"]    { transform: translateY(46px); }
+[data-anim="fade-down"]  { transform: translateY(-46px); }
+[data-anim="fade-left"]  { transform: translateX(56px); }
+[data-anim="fade-right"] { transform: translateX(-56px); }
+[data-anim="zoom"]       { transform: scale(0.82); }
+[data-anim="fade"]       { transform: none; }
+
+[data-anim].in-view {
+  opacity: 1;
+  transform: translate(0, 0) scale(1);
+}
+
+/* Stagger helpers (set inline as style="--d:.1s" or via these classes) */
+.d-1 { --d: 0.08s; }
+.d-2 { --d: 0.16s; }
+.d-3 { --d: 0.24s; }
+.d-4 { --d: 0.32s; }
+.d-5 { --d: 0.40s; }
+.d-6 { --d: 0.48s; }
+
+/* Reduced motion — respect user preference */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  [data-anim] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .hero-photo, .hero-photo-wrap::before, .orbit,
+  .resume-cta .doc-icon, .caret, .scroll-hint .mouse::after {
+    animation: none !important;
+  }
+  .skill-bubble { transition: none; }
+}

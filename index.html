@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vivek Majumdar — AI &amp; Web3 Developer</title>
+  <meta name="description" content="Portfolio of Vivek Majumdar — AI Developer, Web3 Developer, Stellar Soroban Developer and Blockchain Builder." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+</head>
+<body>
+
+  <!-- ================= PRELOADER ================= -->
+  <div id="preloader">
+    <div class="loader-ring"></div>
+    <div class="loader-text">Vivek<span>.</span>dev</div>
+  </div>
+
+  <!-- background layers -->
+  <canvas id="particles-canvas" aria-hidden="true"></canvas>
+  <div id="cursor-glow" aria-hidden="true"></div>
+
+  <!-- ================= NAVBAR ================= -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-brand">
+        <div class="brand-logo-wrap">
+          <svg viewBox="0 0 100 100" class="brand-logo" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="50,8 88,30 88,70 50,92 12,70 12,30" fill="url(#logo-grad)" stroke="url(#stroke-grad)" stroke-width="4" stroke-linejoin="round" />
+            <path d="M30,35 L50,70 L70,35" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M40,35 L50,52.5 L60,35" stroke="url(#inner-grad)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="50" cy="70" r="5" fill="#ffffff" />
+            <circle cx="30" cy="35" r="4" fill="#3B82F6" />
+            <circle cx="70" cy="35" r="4" fill="#3B82F6" />
+            <defs>
+              <linearGradient id="logo-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="rgba(37, 99, 235, 0.2)" />
+                <stop offset="100%" stop-color="rgba(59, 130, 246, 0.05)" />
+              </linearGradient>
+              <linearGradient id="stroke-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#2563EB" />
+                <stop offset="100%" stop-color="#3B82F6" />
+              </linearGradient>
+              <linearGradient id="inner-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#60A5FA" />
+                <stop offset="100%" stop-color="#93C5FD" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Vivek <span>Majumdar</span></span>
+          <span class="brand-sub">AI · Web3 · Blockchain Developer</span>
+        </div>
+      </a>
+
+      <button id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#home" class="active">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#resume">Resume</a>
+        <a href="#about">About Me</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================= HOME / HERO ================= -->
+  <section id="home">
+    <div class="container">
+      <div class="hero-grid">
+
+        <!-- profile image -->
+        <div class="hero-photo-wrap" data-anim="zoom">
+          <div class="orbit" aria-hidden="true">
+            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+          </div>
+          <div class="hero-photo" data-tilt="10">
+            <img src="assets/images/profile.jpg" alt="Vivek Majumdar" />
+          </div>
+        </div>
+
+        <!-- hero text -->
+        <div class="hero-text">
+          <h1 data-anim="fade-up">Hi, I'm <span class="name">Vivek Majumdar</span></h1>
+
+          <div class="hero-roles" data-anim="fade-up" style="--d:.1s">
+            <span class="typed"></span><span class="caret" aria-hidden="true"></span>
+          </div>
+
+          <div class="hero-badges" data-anim="fade-up" style="--d:.18s">
+            <span class="badge">AI Enthusiast</span>
+            <span class="badge">Web3 Developer</span>
+            <span class="badge">Blockchain Engineer</span>
+            <span class="badge">Smart Contract Developer</span>
+            <span class="badge">Full Stack Developer</span>
+            <span class="badge">Open Source Contributor</span>
+          </div>
+
+          <div class="hero-info-grid">
+            <div class="info-card glass" data-anim="fade-up" style="--d:.24s">
+              <div class="icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <h4>Location</h4>
+                <p>Kolkata, India</p>
+              </div>
+            </div>
+            <div class="info-card glass" data-anim="fade-up" style="--d:.32s">
+              <div class="icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+              <div>
+                <h4>Expertise</h4>
+                <p>AI · Web3 · Soroban</p>
+              </div>
+            </div>
+            <div class="info-card glass" data-anim="fade-up" style="--d:.4s">
+              <div class="icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <h4>Contact</h4>
+                <p>majumdarvivek6@gmail.com</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-connect" data-anim="fade-up" style="--d:.48s">
+            <h3>Connect</h3>
+            <div class="social-row">
+              <a class="social-icon" href="https://github.com/Vivek-Alpha06" target="_blank" rel="noopener" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 2.89-.39c.98 0 1.97.13 2.89.39 2.2-1.49 3.16-1.18 3.16-1.18.64 1.59.24 2.76.12 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.35.78 1.05.78 2.12 0 1.53-.01 2.76-.01 3.14 0 .31.2.68.8.56A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+              </a>
+              <a class="social-icon" href="https://www.linkedin.com/in/vivek-majumdar-3b6430372" target="_blank" rel="noopener" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+              </a>
+              <a class="social-icon" href="https://x.com/Vivek_25_05" target="_blank" rel="noopener" aria-label="Twitter / X">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.41l-5.8-7.58-6.64 7.58H.47l8.6-9.83L0 1.15h7.59l5.24 6.93 6.07-6.93zm-1.29 19.5h2.04L6.49 3.24H4.3l13.31 17.41z"/></svg>
+              </a>
+              <a class="social-icon" href="mailto:majumdarvivek6@gmail.com" aria-label="Email">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </a>
+              <a class="social-icon" href="https://www.instagram.com/itzz_vivek2505" target="_blank" rel="noopener" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg>
+              </a>
+              <a class="social-icon" href="#" data-discord="vivek_14747" title="Copy my Discord username" aria-label="Discord (copy username)">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.32 4.37a19.8 19.8 0 0 0-4.89-1.52.07.07 0 0 0-.08.04c-.21.38-.44.87-.6 1.25a18.3 18.3 0 0 0-5.5 0 12.6 12.6 0 0 0-.61-1.25.08.08 0 0 0-.08-.04 19.74 19.74 0 0 0-4.88 1.52.07.07 0 0 0-.04.03C.53 9.05-.32 13.58.1 18.06c0 .02.01.04.03.05a19.9 19.9 0 0 0 6 3.03.08.08 0 0 0 .08-.03c.46-.63.87-1.3 1.22-2a.08.08 0 0 0-.04-.11 13.1 13.1 0 0 1-1.87-.9.08.08 0 0 1-.01-.12c.13-.1.25-.19.37-.29a.07.07 0 0 1 .08-.01c3.93 1.8 8.18 1.8 12.06 0a.07.07 0 0 1 .08.01c.12.1.24.2.37.3a.08.08 0 0 1-.01.12 12.3 12.3 0 0 1-1.87.89.08.08 0 0 0-.04.11c.36.7.77 1.37 1.22 2a.08.08 0 0 0 .08.03 19.84 19.84 0 0 0 6.02-3.03.08.08 0 0 0 .03-.05c.5-5.18-.84-9.68-3.55-13.66a.06.06 0 0 0-.03-.03zM8.02 15.33c-1.18 0-2.16-1.08-2.16-2.42s.96-2.42 2.16-2.42c1.21 0 2.18 1.1 2.16 2.42 0 1.34-.96 2.42-2.16 2.42zm7.97 0c-1.18 0-2.15-1.08-2.15-2.42s.95-2.42 2.15-2.42c1.22 0 2.18 1.1 2.16 2.42 0 1.34-.94 2.42-2.16 2.42z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-hint" aria-hidden="true">
+      <div class="mouse"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title" data-anim="fade-up">Featured <span class="accent">Projects</span></h2>
+      <div class="title-bar" data-anim="zoom"></div>
+      <p class="section-sub" data-anim="fade-up">Things I've designed, engineered and shipped — from AI products to on-chain protocols.</p>
+
+      <div class="projects-grid">
+
+        <!-- Plexa -->
+        <article class="project-card glass" data-anim="fade-up" data-tilt="6">
+          <div class="project-thumb">
+            <svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Plexa preview">
+              <defs>
+                <linearGradient id="pg1" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#0B1B3B"/><stop offset="1" stop-color="#12244E"/>
+                </linearGradient>
+              </defs>
+              <rect width="640" height="360" fill="url(#pg1)"/>
+              <circle cx="520" cy="70" r="130" fill="#2563EB" opacity="0.14"/>
+              <circle cx="90" cy="300" r="100" fill="#3B82F6" opacity="0.10"/>
+              <g stroke="#3B82F6" stroke-width="1.5" opacity="0.55">
+                <line x1="160" y1="120" x2="320" y2="180"/><line x1="320" y1="180" x2="480" y2="120"/>
+                <line x1="320" y1="180" x2="250" y2="270"/><line x1="320" y1="180" x2="410" y2="270"/>
+                <line x1="160" y1="120" x2="250" y2="270"/><line x1="480" y1="120" x2="410" y2="270"/>
+              </g>
+              <g fill="#60A5FA">
+                <circle cx="160" cy="120" r="10"/><circle cx="480" cy="120" r="10"/>
+                <circle cx="320" cy="180" r="14" fill="#3B82F6"/>
+                <circle cx="250" cy="270" r="8"/><circle cx="410" cy="270" r="8"/>
+              </g>
+              <text x="320" y="70" text-anchor="middle" font-family="Sora, sans-serif" font-size="42" font-weight="800" fill="#F9FAFB">Plexa</text>
+            </svg>
+          </div>
+          <div class="project-body">
+            <h3>Plexa</h3>
+            <p>A decentralized group savings (ROSCA) protocol on Stellar — USDC contributions and collateral, governance-based member approval, discount-auction payouts and Reflector oracle pricing.</p>
+            <div class="tech-badges">
+              <span>Rust</span><span>Soroban</span><span>Stellar</span><span>Reflector Oracle</span>
+            </div>
+            <div class="project-actions">
+              <a class="btn btn-outline" href="https://github.com/Vivek-Alpha06/plexa" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 2.89-.39c.98 0 1.97.13 2.89.39 2.2-1.49 3.16-1.18 3.16-1.18.64 1.59.24 2.76.12 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.35.78 1.05.78 2.12 0 1.53-.01 2.76-.01 3.14 0 .31.2.68.8.56A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                GitHub
+              </a>
+              <a class="btn btn-primary" href="#" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Live Demo
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Votex -->
+        <article class="project-card glass" data-anim="fade-up" data-tilt="6" style="--d:.1s">
+          <div class="project-thumb">
+            <svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Votex preview">
+              <defs>
+                <linearGradient id="pg2" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#101A33"/><stop offset="1" stop-color="#0A1F44"/>
+                </linearGradient>
+              </defs>
+              <rect width="640" height="360" fill="url(#pg2)"/>
+              <circle cx="110" cy="80" r="120" fill="#2563EB" opacity="0.13"/>
+              <g transform="translate(230,110)">
+                <rect x="0" y="30" width="180" height="120" rx="12" fill="#111827" stroke="#3B82F6" stroke-width="2"/>
+                <rect x="55" y="0" width="70" height="46" rx="8" fill="#2563EB"/>
+                <path d="M75 22 l10 10 l22 -22" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                <rect x="24" y="62" width="132" height="10" rx="5" fill="#1E3A8A"/>
+                <rect x="24" y="86" width="100" height="10" rx="5" fill="#1E3A8A"/>
+                <rect x="24" y="110" width="118" height="10" rx="5" fill="#1E3A8A"/>
+              </g>
+              <text x="320" y="86" text-anchor="middle" font-family="Sora, sans-serif" font-size="42" font-weight="800" fill="#F9FAFB">Votex</text>
+            </svg>
+          </div>
+          <div class="project-body">
+            <h3>Votex</h3>
+            <p>A decentralized governance voting app on Stellar — on-chain vote logic in Soroban smart contracts with a fast React/Vite frontend, deployed on Vercel.</p>
+            <div class="tech-badges">
+              <span>Rust</span><span>Soroban</span><span>React</span><span>Vite</span>
+            </div>
+            <div class="project-actions">
+              <a class="btn btn-outline" href="https://github.com/Vivek-Alpha06/votex" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 2.89-.39c.98 0 1.97.13 2.89.39 2.2-1.49 3.16-1.18 3.16-1.18.64 1.59.24 2.76.12 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.35.78 1.05.78 2.12 0 1.53-.01 2.76-.01 3.14 0 .31.2.68.8.56A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                GitHub
+              </a>
+              <a class="btn btn-primary" href="#" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Live Demo
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- AI Interviewer -->
+        <article class="project-card glass" data-anim="fade-up" data-tilt="6" style="--d:.2s">
+          <div class="project-thumb">
+            <svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AI Interviewer preview">
+              <defs>
+                <linearGradient id="pg3" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#0D1530"/><stop offset="1" stop-color="#151F3F"/>
+                </linearGradient>
+              </defs>
+              <rect width="640" height="360" fill="url(#pg3)"/>
+              <circle cx="540" cy="290" r="130" fill="#3B82F6" opacity="0.10"/>
+              <g transform="translate(150,120)">
+                <rect x="0" y="0" width="200" height="46" rx="23" fill="#111827" stroke="#3B82F6" stroke-width="1.5"/>
+                <circle cx="23" cy="23" r="12" fill="#2563EB"/>
+                <rect x="46" y="16" width="130" height="8" rx="4" fill="#1E3A8A"/>
+                <rect x="90" y="66" width="200" height="46" rx="23" fill="#2563EB" opacity="0.9"/>
+                <rect x="112" y="82" width="140" height="8" rx="4" fill="#BFDBFE"/>
+                <rect x="0" y="132" width="160" height="46" rx="23" fill="#111827" stroke="#3B82F6" stroke-width="1.5"/>
+                <circle cx="23" cy="155" r="12" fill="#2563EB"/>
+                <rect x="46" y="148" width="90" height="8" rx="4" fill="#1E3A8A"/>
+              </g>
+              <text x="320" y="80" text-anchor="middle" font-family="Sora, sans-serif" font-size="36" font-weight="800" fill="#F9FAFB">AI Interviewer</text>
+            </svg>
+          </div>
+          <div class="project-body">
+            <h3>AI Interviewer</h3>
+            <p>Aptus — an AI mock-interview platform with real-time question generation and answer evaluation via the Gemini API, plus multi-signal cheating detection using camera &amp; mic monitoring.</p>
+            <div class="tech-badges">
+              <span>React</span><span>Gemini API</span><span>Supabase</span><span>Clerk</span>
+            </div>
+            <div class="project-actions">
+              <a class="btn btn-outline" href="https://github.com/Vivek-Alpha06/ai-interviewer" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 2.89-.39c.98 0 1.97.13 2.89.39 2.2-1.49 3.16-1.18 3.16-1.18.64 1.59.24 2.76.12 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.35.78 1.05.78 2.12 0 1.53-.01 2.76-.01 3.14 0 .31.2.68.8.56A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                GitHub
+              </a>
+              <a class="btn btn-primary" href="#" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Live Demo
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Calculator -->
+        <article class="project-card glass" data-anim="fade-up" data-tilt="6" style="--d:.1s">
+          <div class="project-thumb">
+            <svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Calculator preview">
+              <defs>
+                <linearGradient id="pg4" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#0B1428"/><stop offset="1" stop-color="#101F42"/>
+                </linearGradient>
+              </defs>
+              <rect width="640" height="360" fill="url(#pg4)"/>
+              <circle cx="120" cy="60" r="110" fill="#2563EB" opacity="0.12"/>
+              <g transform="translate(250,60)">
+                <rect x="0" y="0" width="140" height="240" rx="16" fill="#111827" stroke="#3B82F6" stroke-width="2"/>
+                <rect x="14" y="16" width="112" height="44" rx="8" fill="#0B1220" stroke="#1E3A8A"/>
+                <text x="118" y="46" text-anchor="end" font-family="Sora, sans-serif" font-size="24" font-weight="700" fill="#60A5FA">128</text>
+                <g fill="#1E3A8A">
+                  <rect x="14" y="76" width="30" height="30" rx="7"/><rect x="55" y="76" width="30" height="30" rx="7"/><rect x="96" y="76" width="30" height="30" rx="7" fill="#2563EB"/>
+                  <rect x="14" y="117" width="30" height="30" rx="7"/><rect x="55" y="117" width="30" height="30" rx="7"/><rect x="96" y="117" width="30" height="30" rx="7" fill="#2563EB"/>
+                  <rect x="14" y="158" width="30" height="30" rx="7"/><rect x="55" y="158" width="30" height="30" rx="7"/><rect x="96" y="158" width="30" height="30" rx="7" fill="#2563EB"/>
+                  <rect x="14" y="199" width="71" height="30" rx="7"/><rect x="96" y="199" width="30" height="30" rx="7" fill="#3B82F6"/>
+                </g>
+              </g>
+              <text x="150" y="200" text-anchor="middle" font-family="Sora, sans-serif" font-size="34" font-weight="800" fill="#F9FAFB">Calc</text>
+            </svg>
+          </div>
+          <div class="project-body">
+            <h3>Calculator</h3>
+            <p>A sleek scientific calculator with keyboard support, expression history and a glassmorphic dark UI — built with zero dependencies.</p>
+            <div class="tech-badges">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+            <div class="project-actions">
+              <a class="btn btn-outline" href="https://github.com/Vivek-Alpha06/calculator" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 2.89-.39c.98 0 1.97.13 2.89.39 2.2-1.49 3.16-1.18 3.16-1.18.64 1.59.24 2.76.12 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.35.78 1.05.78 2.12 0 1.53-.01 2.76-.01 3.14 0 .31.2.68.8.56A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                GitHub
+              </a>
+              <a class="btn btn-primary" href="#" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Live Demo
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- SplitEX -->
+        <article class="project-card glass" data-anim="fade-up" data-tilt="6" style="--d:.2s">
+          <div class="project-thumb">
+            <svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="SplitEX preview">
+              <defs>
+                <linearGradient id="pg5" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#0E1B36"/><stop offset="1" stop-color="#0B2350"/>
+                </linearGradient>
+              </defs>
+              <rect width="640" height="360" fill="url(#pg5)"/>
+              <circle cx="520" cy="60" r="120" fill="#3B82F6" opacity="0.12"/>
+              <g transform="translate(200,110)">
+                <circle cx="30" cy="30" r="26" fill="#2563EB"/>
+                <circle cx="210" cy="30" r="26" fill="#1E3A8A"/>
+                <circle cx="120" cy="120" r="26" fill="#3B82F6"/>
+                <g stroke="#60A5FA" stroke-width="2.5" stroke-dasharray="6 5">
+                  <line x1="52" y1="42" x2="100" y2="102"/>
+                  <line x1="188" y1="42" x2="140" y2="102"/>
+                  <line x1="56" y1="30" x2="184" y2="30"/>
+                </g>
+                <text x="120" y="36" text-anchor="middle" font-family="Sora, sans-serif" font-size="22" font-weight="800" fill="#F9FAFB">₹</text>
+              </g>
+              <text x="320" y="80" text-anchor="middle" font-family="Sora, sans-serif" font-size="40" font-weight="800" fill="#F9FAFB">SplitEX</text>
+            </svg>
+          </div>
+          <div class="project-body">
+            <h3>SplitEX</h3>
+            <p>SplitChain — decentralized bill-splitting on Stellar. Groups track and settle shared expenses on-chain with transparent balances and minimal settlement transactions.</p>
+            <div class="tech-badges">
+              <span>React</span><span>Soroban</span><span>Stellar</span><span>Node.js</span>
+            </div>
+            <div class="project-actions">
+              <a class="btn btn-outline" href="https://github.com/Vivek-Alpha06/splitex" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 2.89-.39c.98 0 1.97.13 2.89.39 2.2-1.49 3.16-1.18 3.16-1.18.64 1.59.24 2.76.12 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.35.78 1.05.78 2.12 0 1.53-.01 2.76-.01 3.14 0 .31.2.68.8.56A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                GitHub
+              </a>
+              <a class="btn btn-primary" href="#" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Live Demo
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- TrustPay -->
+        <article class="project-card glass" data-anim="fade-up" data-tilt="6" style="--d:.3s">
+          <div class="project-thumb">
+            <svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="TrustPay preview">
+              <defs>
+                <linearGradient id="pg6" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#101832"/><stop offset="1" stop-color="#0A1E44"/>
+                </linearGradient>
+              </defs>
+              <rect width="640" height="360" fill="url(#pg6)"/>
+              <circle cx="100" cy="280" r="120" fill="#2563EB" opacity="0.12"/>
+              <g transform="translate(250,90)">
+                <path d="M70 0 L140 28 V86 C140 138 108 168 70 184 C32 168 0 138 0 86 V28 Z" fill="#111827" stroke="#3B82F6" stroke-width="3"/>
+                <path d="M42 92 l20 20 l38 -42" stroke="#3B82F6" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+              </g>
+              <text x="320" y="66" text-anchor="middle" font-family="Sora, sans-serif" font-size="38" font-weight="800" fill="#F9FAFB">TrustPay</text>
+            </svg>
+          </div>
+          <div class="project-body">
+            <h3>TrustPay</h3>
+            <p>Escrow-based payment protocol on Stellar. Funds lock in Soroban smart contracts and release only when both parties confirm — trustless by design.</p>
+            <div class="tech-badges">
+              <span>Rust</span><span>Soroban</span><span>Stellar</span><span>TypeScript</span>
+            </div>
+            <div class="project-actions">
+              <a class="btn btn-outline" href="https://github.com/Vivek-Alpha06/trustpay" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 2.89-.39c.98 0 1.97.13 2.89.39 2.2-1.49 3.16-1.18 3.16-1.18.64 1.59.24 2.76.12 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.35.78 1.05.78 2.12 0 1.53-.01 2.76-.01 3.14 0 .31.2.68.8.56A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                GitHub
+              </a>
+              <a class="btn btn-primary" href="#" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Live Demo
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SKILLS ================= -->
+  <section id="skills" class="section">
+    <div class="container">
+      <h2 class="section-title" data-anim="fade-up">Technical <span class="accent">Skills</span></h2>
+      <div class="title-bar" data-anim="zoom"></div>
+      <p class="section-sub" data-anim="fade-up">The technologies I build with — hover the bubbles.</p>
+
+      <div class="bubble-field" data-anim="fade" aria-label="Floating technology icons"></div>
+
+      <div class="skills-cards">
+        <div class="skill-card glass" data-anim="fade-up">
+          <div class="head">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+            <h3>Programming Languages</h3>
+          </div>
+          <ul>
+            <li>JavaScript / TypeScript</li>
+            <li>Python</li>
+            <li>Rust</li>
+            <li>Java</li>
+            <li>C / C++ &amp; SQL</li>
+          </ul>
+        </div>
+
+        <div class="skill-card glass" data-anim="fade-up" style="--d:.1s">
+          <div class="head">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+            <h3>Web Technologies</h3>
+          </div>
+          <ul>
+            <li>HTML5, CSS3 &amp; Tailwind</li>
+            <li>React, Next.js &amp; Vite</li>
+            <li>Node.js &amp; Express</li>
+            <li>Supabase &amp; Firebase</li>
+            <li>REST APIs &amp; Clerk Auth</li>
+          </ul>
+        </div>
+
+        <div class="skill-card glass" data-anim="fade-up" style="--d:.2s">
+          <div class="head">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div>
+            <h3>Blockchain</h3>
+          </div>
+          <ul>
+            <li>Stellar SDK</li>
+            <li>Soroban Smart Contracts</li>
+            <li>Reflector Oracle</li>
+            <li>Wallet Integration</li>
+            <li>DeFi Protocol Design</li>
+          </ul>
+        </div>
+
+        <div class="skill-card glass" data-anim="fade-up" style="--d:.3s">
+          <div class="head">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
+            <h3>Tools</h3>
+          </div>
+          <ul>
+            <li>Git &amp; GitHub</li>
+            <li>Vercel &amp; Postman</li>
+            <li>Gemini API</li>
+            <li>VS Code &amp; Linux</li>
+            <li>DSA, DBMS &amp; OS Fundamentals</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CERTIFICATES ================= -->
+  <section id="certificates" class="section">
+    <div class="container">
+      <h2 class="section-title" data-anim="fade-up">My <span class="accent">Certificates</span></h2>
+      <div class="title-bar" data-anim="zoom"></div>
+      <p class="section-sub" data-anim="fade-up">Credentials and achievements collected along the way.</p>
+
+      <div class="certs-grid">
+        <article class="cert-card glass" data-anim="fade-up">
+          <div class="cert-thumb">
+            <svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="cg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E1B3C"/><stop offset="1" stop-color="#14295A"/></linearGradient></defs><rect width="640" height="400" fill="url(#cg1)"/><rect x="60" y="50" width="520" height="300" rx="14" fill="#0B1220" stroke="#3B82F6" stroke-width="2"/><circle cx="320" cy="140" r="38" fill="none" stroke="#3B82F6" stroke-width="3"/><path d="M303 140 l12 12 l22 -24" stroke="#3B82F6" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="170" y="212" width="300" height="12" rx="6" fill="#2563EB"/><rect x="220" y="242" width="200" height="9" rx="4" fill="#1E3A8A"/><rect x="250" y="268" width="140" height="9" rx="4" fill="#1E3A8A"/><text x="320" y="330" text-anchor="middle" font-family="Sora,sans-serif" font-size="16" font-weight="700" fill="#60A5FA">CERTIFICATE</text></svg>
+          </div>
+          <div class="cert-body">
+            <h3>Software Programmer: Python — Gold Category</h3>
+            <span class="cert-org">NASSCOM FutureSkills Prime (MeitY, Govt. of India)</span>
+            <span class="cert-year">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              2026 · ID FSP/2026/4/10283871
+            </span>
+            <a class="btn btn-primary" href="assets/certificates/nasscom-python-gold.pdf" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+              View Certificate
+            </a>
+          </div>
+        </article>
+
+        <article class="cert-card glass" data-anim="fade-up" style="--d:.1s">
+          <div class="cert-thumb">
+            <svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="cg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101A36"/><stop offset="1" stop-color="#0B2350"/></linearGradient></defs><rect width="640" height="400" fill="url(#cg2)"/><rect x="60" y="50" width="520" height="300" rx="14" fill="#0B1220" stroke="#3B82F6" stroke-width="2"/><g transform="translate(282,102)"><circle cx="38" cy="38" r="36" fill="none" stroke="#3B82F6" stroke-width="3"/><circle cx="38" cy="38" r="14" fill="#2563EB"/><circle cx="38" cy="2" r="6" fill="#60A5FA"/><circle cx="72" cy="52" r="6" fill="#60A5FA"/><circle cx="6" cy="52" r="6" fill="#60A5FA"/></g><rect x="170" y="212" width="300" height="12" rx="6" fill="#2563EB"/><rect x="220" y="242" width="200" height="9" rx="4" fill="#1E3A8A"/><rect x="250" y="268" width="140" height="9" rx="4" fill="#1E3A8A"/><text x="320" y="330" text-anchor="middle" font-family="Sora,sans-serif" font-size="16" font-weight="700" fill="#60A5FA">CERTIFICATE</text></svg>
+          </div>
+          <div class="cert-body">
+            <h3>Data Structures &amp; Algorithms in Java</h3>
+            <span class="cert-org">Apna College</span>
+            <span class="cert-year">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              2025
+            </span>
+            <a class="btn btn-primary" href="assets/certificates/apna-college-dsa-java.pdf" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+              View Certificate
+            </a>
+          </div>
+        </article>
+
+        <article class="cert-card glass" data-anim="fade-up" style="--d:.2s">
+          <div class="cert-thumb">
+            <svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="cg3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0C1730"/><stop offset="1" stop-color="#132A5C"/></linearGradient></defs><rect width="640" height="400" fill="url(#cg3)"/><rect x="60" y="50" width="520" height="300" rx="14" fill="#0B1220" stroke="#3B82F6" stroke-width="2"/><g transform="translate(288,104)" fill="#3B82F6"><path d="M30 0 l9 18 20 3 -14.5 14 3.5 20 -18 -9.5 -18 9.5 3.5 -20 -14.5 -14 20 -3 z"/></g><rect x="170" y="212" width="300" height="12" rx="6" fill="#2563EB"/><rect x="220" y="242" width="200" height="9" rx="4" fill="#1E3A8A"/><rect x="250" y="268" width="140" height="9" rx="4" fill="#1E3A8A"/><text x="320" y="330" text-anchor="middle" font-family="Sora,sans-serif" font-size="16" font-weight="700" fill="#60A5FA">SCORECARD</text></svg>
+          </div>
+          <div class="cert-body">
+            <h3>FutureSkills Prime — Assessment Scorecard</h3>
+            <span class="cert-org">NASSCOM · IT2024022</span>
+            <span class="cert-year">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              2026
+            </span>
+            <a class="btn btn-primary" href="assets/certificates/nasscom-scorecard.pdf" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+              View Certificate
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= RESUME ================= -->
+  <section id="resume" class="section">
+    <div class="container">
+      <h2 class="section-title" data-anim="fade-up">My <span class="accent">Resume</span></h2>
+      <div class="title-bar" data-anim="zoom"></div>
+      <p class="section-sub" data-anim="fade-up">A quick snapshot — download the full version below.</p>
+
+      <div class="resume-wrap">
+        <div class="resume-preview glass" data-anim="fade-right">
+          <div class="rp-head">
+            <h3>Vivek Majumdar</h3>
+            <p>AI · Web3 · Stellar Soroban Developer</p>
+          </div>
+          <div class="rp-block">
+            <h4>Summary</h4>
+            <p>Full-stack and blockchain developer building production-grade apps across AI, Web3 and DeFi. I design and deploy Soroban smart contracts on Stellar and modern full-stack apps — owning projects end-to-end from contract architecture to UI to deployment.</p>
+          </div>
+          <div class="rp-block">
+            <h4>Core Skills</h4>
+            <ul>
+              <li>Rust · Soroban smart contracts · Stellar SDK</li>
+              <li>JavaScript / TypeScript · React · Next.js · Node.js</li>
+              <li>Python · Gemini API · Supabase · Firebase</li>
+            </ul>
+          </div>
+          <div class="rp-block">
+            <h4>Education &amp; Highlights</h4>
+            <ul>
+              <li>B.Tech CSE, RCC Institute of IT — CGPA 8.85</li>
+              <li>Built Aptus, Plexa, Votex &amp; SplitChain</li>
+              <li>NASSCOM FutureSkills Prime — Python (Gold)</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="resume-cta glass" data-anim="fade-left">
+          <div class="doc-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          </div>
+          <h3>Grab the Full Resume</h3>
+          <p>Complete education, experience and project details in one document.</p>
+          <div class="btns">
+            <a class="btn btn-primary" href="assets/resume/Vivek_Majumdar_Resume.pdf" download="Vivek_Majumdar_Resume.pdf">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Download Resume
+            </a>
+            <a class="btn btn-outline" href="assets/resume/Vivek_Majumdar_Resume.pdf" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+              View Resume
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title" data-anim="fade-up">About <span class="accent">Me</span></h2>
+      <div class="title-bar" data-anim="zoom"></div>
+      <p class="section-sub" data-anim="fade-up">My journey so far — education, experience and milestones.</p>
+
+      <div class="counters">
+        <div class="counter-card glass" data-anim="zoom">
+          <div class="num" data-count="6" data-suffix="+">0</div>
+          <div class="lbl">Projects Built</div>
+        </div>
+        <div class="counter-card glass" data-anim="zoom" style="--d:.1s">
+          <div class="num" data-count="10" data-suffix="+">0</div>
+          <div class="lbl">Technologies</div>
+        </div>
+        <div class="counter-card glass" data-anim="zoom" style="--d:.2s">
+          <div class="num" data-count="2" data-suffix="">0</div>
+          <div class="lbl">Certifications</div>
+        </div>
+        <div class="counter-card glass" data-anim="zoom" style="--d:.3s">
+          <div class="num" data-count="4" data-suffix="th">0</div>
+          <div class="lbl">Semester · CGPA 8.85</div>
+        </div>
+      </div>
+
+      <div class="timeline">
+        <div class="tl-item" data-anim="fade-right">
+          <div class="tl-card glass">
+            <span class="tl-tag">Education</span>
+            <h3>B.Tech, Computer Science &amp; Engineering</h3>
+            <div class="where">RCC Institute of Information Technology</div>
+            <div class="when">Expected 2028 · Currently 4th Semester · CGPA 8.85</div>
+            <p>Studying core CS — Data Structures &amp; Algorithms, DBMS, Operating Systems and Software Engineering (SDLC, UML) — alongside hands-on AI and Web3 building.</p>
+          </div>
+        </div>
+
+        <div class="tl-item" data-anim="fade-left">
+          <div class="tl-card glass">
+            <span class="tl-tag">Project</span>
+            <h3>Plexa (ChainKitty) — Group Savings Protocol</h3>
+            <div class="where">Stellar · Soroban · Rust</div>
+            <div class="when">2025 — Present</div>
+            <p>Architected a decentralized ROSCA protocol with a Factory + Group contract design — USDC collateral, governance approval, discount-auction payouts and Reflector oracle valuation.</p>
+          </div>
+        </div>
+
+        <div class="tl-item" data-anim="fade-right">
+          <div class="tl-card glass">
+            <span class="tl-tag">Project</span>
+            <h3>Aptus — AI Mock Interview Platform</h3>
+            <div class="where">React · Gemini API · Supabase · Clerk</div>
+            <div class="when">2025</div>
+            <p>Built a full-stack AI interview platform with real-time question generation and response evaluation, plus a multi-signal cheating detection system using camera and microphone monitoring.</p>
+          </div>
+        </div>
+
+        <div class="tl-item" data-anim="fade-left">
+          <div class="tl-card glass">
+            <span class="tl-tag">Achievement</span>
+            <h3>NASSCOM FutureSkills Prime — Gold</h3>
+            <div class="where">MeitY, Government of India</div>
+            <div class="when">April 2026</div>
+            <p>Certified Software Programmer in Python at the Gold category (70%+). Credential ID FSP/2026/4/10283871.</p>
+          </div>
+        </div>
+
+        <div class="tl-item" data-anim="fade-right">
+          <div class="tl-card glass">
+            <span class="tl-tag">Project</span>
+            <h3>Votex &amp; SplitChain — Stellar dApps</h3>
+            <div class="where">React · Vite · Soroban · Vercel</div>
+            <div class="when">2025</div>
+            <p>Shipped a decentralized governance voting app and an on-chain bill-splitting app on Stellar — resolving real production deployment challenges on Vercel along the way.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 class="section-title" data-anim="fade-up">Get In <span class="accent">Touch</span></h2>
+      <div class="title-bar" data-anim="zoom"></div>
+      <p class="section-sub" data-anim="fade-up">Have a project, an idea or an opportunity? My inbox is always open.</p>
+
+      <div class="contact-wrap">
+        <div class="contact-info glass" data-anim="fade-right">
+          <h3>Let's build something great.</h3>
+          <p>Whether it's an AI product, a smart contract or a full-stack app — I'd love to hear about it.</p>
+
+          <div class="contact-lines">
+            <div class="contact-line">
+              <div class="icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <h4>Email</h4>
+                <p>majumdarvivek6@gmail.com</p>
+              </div>
+            </div>
+            <div class="contact-line">
+              <div class="icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <h4>Location</h4>
+                <p>Kolkata, West Bengal, India</p>
+              </div>
+            </div>
+            <div class="contact-line">
+              <div class="icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <h4>Phone</h4>
+                <p>+91 62945 49939</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-row">
+            <a class="social-icon" href="https://github.com/Vivek-Alpha06" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 2.89-.39c.98 0 1.97.13 2.89.39 2.2-1.49 3.16-1.18 3.16-1.18.64 1.59.24 2.76.12 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.35.78 1.05.78 2.12 0 1.53-.01 2.76-.01 3.14 0 .31.2.68.8.56A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+            </a>
+            <a class="social-icon" href="https://www.linkedin.com/in/vivek-majumdar-3b6430372" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+            </a>
+            <a class="social-icon" href="https://x.com/Vivek_25_05" target="_blank" rel="noopener" aria-label="Twitter / X">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.41l-5.8-7.58-6.64 7.58H.47l8.6-9.83L0 1.15h7.59l5.24 6.93 6.07-6.93zm-1.29 19.5h2.04L6.49 3.24H4.3l13.31 17.41z"/></svg>
+            </a>
+            <a class="social-icon" href="mailto:majumdarvivek6@gmail.com" aria-label="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form glass" id="contact-form" data-anim="fade-left" novalidate>
+          <div class="form-group">
+            <label for="cf-name">Name</label>
+            <input type="text" id="cf-name" name="name" placeholder="Your full name" autocomplete="name" />
+            <span class="error-msg"></span>
+          </div>
+          <div class="form-group">
+            <label for="cf-email">Email</label>
+            <input type="email" id="cf-email" name="email" placeholder="you@example.com" autocomplete="email" />
+            <span class="error-msg"></span>
+          </div>
+          <div class="form-group">
+            <label for="cf-message">Message</label>
+            <textarea id="cf-message" name="message" placeholder="Tell me about your project…"></textarea>
+            <span class="error-msg"></span>
+          </div>
+          <button type="submit" class="btn btn-primary" id="send-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            <span class="btn-label">Send Message</span>
+          </button>
+          <div class="form-success" id="form-success" role="status">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            Message sent successfully! I'll get back to you soon.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> <span>Vivek Majumdar</span>. Built with passion &amp; caffeine.</p>
+      <div class="footer-social">
+        <a class="social-icon" href="https://github.com/Vivek-Alpha06" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 2.89-.39c.98 0 1.97.13 2.89.39 2.2-1.49 3.16-1.18 3.16-1.18.64 1.59.24 2.76.12 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.35.78 1.05.78 2.12 0 1.53-.01 2.76-.01 3.14 0 .31.2.68.8.56A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+        </a>
+        <a class="social-icon" href="https://www.linkedin.com/in/vivek-majumdar-3b6430372" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+        </a>
+        <a class="social-icon" href="https://x.com/Vivek_25_05" target="_blank" rel="noopener" aria-label="Twitter / X">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.41l-5.8-7.58-6.64 7.58H.47l8.6-9.83L0 1.15h7.59l5.24 6.93 6.07-6.93zm-1.29 19.5h2.04L6.49 3.24H4.3l13.31 17.41z"/></svg>
+        </a>
+        <a class="social-icon" href="mailto:majumdarvivek6@gmail.com" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- back to top -->
+  <button id="back-to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <!-- Scripts -->
+  <script src="js/particles.js" defer></script>
+  <script src="js/app.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/contact.js" defer></script>
+</body>
+</html>
